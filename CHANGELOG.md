@@ -1,45 +1,84 @@
 # CHANGELOG — ARCA SYSTEM
 
-Histórico de desenvolvimento do sistema ARCA.
+Registro de evolução do sistema ARCA.
+
+## V0.5 — 06/12/2026
+
+### Adicionado
+
+- Cadastro individual de dívidas com nome e valor.
+- Armazenamento em listas aninhadas.
+- Exibição numerada das dívidas.
+- Remoção individual de dívidas.
+- Atualização de nomes e valores.
+- Implementação das operações CRUD.
+
+### Melhorado
+
+- Menu principal com sete opções.
+- Cálculo do total de dívidas.
+- Consulta de saldo financeiro.
+- Validação de opções numéricas.
+- Organização das funções.
+
+### Testes
+
+- 11 testes funcionais manuais realizados.
+- 11 testes aprovados.
+- Nenhuma falha nos testes realizados.
+
+## V0.4.1 — Correção de bugs
+
+### Corrigido
+
+- Referências desnecessárias a variáveis locais.
+- Erro UnboundLocalError no cadastro de salário.
 
 ## V0.4 — 02/12/2026
 
 ### Adicionado
-- Funções independentes.
-- Passagem de parâmetros e argumentos.
+
+- Modularização com funções.
+- Utilização de parâmetros.
 - Retorno de valores.
 
 ### Melhorado
-- Organização e modularização do código.
+
+- Organização do código.
 - Substituição do while pelo for no cadastro de dívidas.
-- Separação das responsabilidades do sistema.
 
 ## V0.3
 
 ### Adicionado
-- Menu principal interativo.
+
+- Menu interativo.
 - Cadastro de salário.
 - Consulta de saldo.
-- Opção de encerramento do sistema.
-- Tratamento de opções inválidas do menu.
+- Opção para encerrar o sistema.
+- Tratamento de opções numéricas inválidas.
 
 ## V0.2
 
 ### Adicionado
+
 - Cadastro de múltiplas dívidas.
-- Contador e acumulador.
+- Contadores e acumuladores.
 - Estrutura de repetição while.
 
 ## V0.1
 
 ### Adicionado
+
 - Cadastro de salário e dívida.
 - Cálculo de saldo.
 - Classificação da situação financeira.
 
-## V0.5 — Planejado
+## V0.6 — Planejado
 
-- Implementação de listas.
-- Cadastro individual de dívidas.
-- Identificação das dívidas por nome.
-- Listagem e exclusão de dívidas.
+- Utilização de dicionários.
+- Registros financeiros mais detalhados.
+- Melhoria na estrutura dos dados.
+
+---
+
+ARCA SYSTEM | LEVELFLUX
